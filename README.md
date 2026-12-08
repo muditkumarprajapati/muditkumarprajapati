@@ -38,7 +38,7 @@ I started by fixing what broke, so I build in systems and ship in code. From sel
 | Project | Focus | Description | Links |
 | :--- | :--- | :--- | :--- |
 | **ArixByte Cloud & Infrastructures** | `Cloud · VPS · VDS` | Reliable hosting infrastructure, cloud solutions, VPS, VDS, and game server services targeting 99.9% uptime. | [Case Study](https://muditkumar.net/work/arixbyte-cloud) · [Website](https://arixbyte.com) · [Cloud Installer](https://github.com/muditkumarprajapati/cloud-installer) |
-| **ArixByte Technologies** | `Core Systems` | Core software engineering, developer tooling, and scalable automation systems powering the ArixByte ecosystem. | [Case Study](https://muditkumar.net/work/arixbyte-technologies) |
+| **ArixByte Technologies** | `Dedicated Servers` | Dedicated server provider & management division selling and renting bare-metal servers to businesses and brands. | [Case Study](https://muditkumar.net/work/arixbyte-technologies) · [Website](https://arixbyte.com) |
 | **ArixByte Studios** | `Product · UI/UX` | Creative and innovation division focused on full-stack applications, digital products, and brand craft. | [Case Study](https://muditkumar.net/work/arixbyte-studios) |
 | **ArixVM** | `KVM · Proxmox VE` | High-speed virtual machine & container orchestration panel for Proxmox compute nodes and clean VM lifecycle management. | [Case Study](https://muditkumar.net/work/arixvm) · [GitHub](https://github.com/muditkumarprajapati/ArixVM) |
 | **ArixShield** | `Cybersecurity` | Exploring 24/7 edge protection, DDoS mitigation, and infrastructure security across the ArixByte ecosystem. | [Case Study](https://muditkumar.net/work/arixshield) · [ArixShield Lite](https://github.com/muditkumarprajapati/arixshield-lite) |
