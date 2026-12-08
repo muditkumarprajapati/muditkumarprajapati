@@ -37,7 +37,7 @@ I started by fixing what broke, so I build in systems and ship in code. From sel
 
 | Project | Focus | Description | Links |
 | :--- | :--- | :--- | :--- |
-| **ArixByte Cloud & Infrastructures** | `Cloud · VPS · VDS` | Reliable hosting infrastructure, cloud solutions, VPS, VDS, and game server services targeting 99.9% uptime. | [Case Study](https://muditkumar.net/work/arixbyte-cloud) · [Website](https://arixbyte.com) · [GitHub](https://github.com/muditkumarprajapati/ArixByte-Cloud) |
+| **ArixByte Cloud & Infrastructures** | `Cloud · VPS · VDS` | Reliable hosting infrastructure, cloud solutions, VPS, VDS, and game server services targeting 99.9% uptime. | [Case Study](https://muditkumar.net/work/arixbyte-cloud) · [Website](https://arixbyte.com) · [Cloud Installer](https://github.com/muditkumarprajapati/cloud-installer) |
 | **ArixByte Technologies** | `Core Systems` | Core software engineering, developer tooling, and scalable automation systems powering the ArixByte ecosystem. | [Case Study](https://muditkumar.net/work/arixbyte-technologies) |
 | **ArixByte Studios** | `Product · UI/UX` | Creative and innovation division focused on full-stack applications, digital products, and brand craft. | [Case Study](https://muditkumar.net/work/arixbyte-studios) |
 | **ArixVM** | `KVM · Proxmox VE` | High-speed virtual machine & container orchestration panel for Proxmox compute nodes and clean VM lifecycle management. | [Case Study](https://muditkumar.net/work/arixvm) · [GitHub](https://github.com/muditkumarprajapati/ArixVM) |
