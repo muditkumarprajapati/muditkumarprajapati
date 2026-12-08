@@ -67,6 +67,18 @@ I started by fixing what broke, so I build in systems and ship in code. From sel
 
 ---
 
+### 🤖 AI Skills & Agent Tooling
+
+Cross-agent `SKILL.md` & `AGENTS.md` packages built for **Claude Code**, **Codex CLI**, and **Google Antigravity**.
+
+| Skill | Supported Agents | Commands & Capabilities | Links |
+| :--- | :--- | :--- | :--- |
+| **BetterSEO** (`v1.0.0`) | `Claude Code` · `Codex CLI` · `Antigravity` | `/betterseo setup`, `audit`, `fix`, `keywords`, `schema`, `report` — automated technical SEO audits, JSON-LD structured data, Core Web Vitals checks & `llms.txt` generation. | [GitHub](https://github.com/muditkumarprajapati/betterseo) · [Case Study](https://muditkumar.net/work/betterseo) |
+
+<sub>*More AI agent skills & automation tools coming soon.*</sub>
+
+---
+
 ### 🛠️ Tech Stack & Capabilities
 
 **Web & Application Development**  
@@ -100,8 +112,11 @@ I started by fixing what broke, so I build in systems and ship in code. From sel
 
 ### 🤝 Collaborations & Ecosystem
 
-> Worked across **36+ collaborations, hosting deployments & deliverables**:  
+> **Companies, Hosting & Platforms:**  
 > `Google Cloud` · `GitHub India` · `NVIDIA (Tester)` · `Lovable` · `OpenClaw` · `Adhkirat Infotech (Cyber Analyst)` · `GetVeevz` · `OpCap Media` · `Pinoy Nodes` · `LylaNodes` · `Qloxhost` · `Grootop Host` · `Creeper Castle` · `Hexgame` · `Hexonode` · `Flashnodes` · `mcserver.in` · `AlbusCloud` · `ShreeCloud` · `GladByte`
+>
+> **YouTubers & Creators:**  
+> `Xonio Playzzz` · `Adi Spot` · `9+ YouTubers & Gaming Streamers` *(view on [muditkumar.net](https://muditkumar.net))*
 
 ---
 
@@ -109,8 +124,10 @@ I started by fixing what broke, so I build in systems and ship in code. From sel
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=muditkumarprajapati&show_icons=true&hide_border=true&bg_color=00000000&title_color=F25C05&icon_color=F25C05&text_color=8B949E" alt="Mudit's GitHub stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muditkumarprajapati&layout=compact&hide_border=true&bg_color=00000000&title_color=F25C05&text_color=8B949E" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=muditkumarprajapati&show_icons=true&hide_border=true&bg_color=00000000&title_color=F25C05&icon_color=F25C05&text_color=8B949E" alt="Mudit's GitHub stats" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=muditkumarprajapati&layout=compact&hide_border=true&bg_color=00000000&title_color=F25C05&text_color=8B949E" alt="Top Languages" />
+<br/>
+<img height="170" src="https://streak-stats.demolab.com?user=muditkumarprajapati&hide_border=true&background=00000000&ring=F25C05&fire=F25C05&currStreakLabel=F25C05&sideNums=8B949E&currStreakNum=8B949E&dates=8B949E&sideLabels=8B949E" alt="GitHub Streak" />
 
 </div>
 
